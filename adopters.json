@@ -1,0 +1,28 @@
+{
+  "updated": "2026-11-29",
+  "rule_repository": "wangma/fork-playbook",
+  "repositories": [
+    {
+      "name": "wangma/pikvm",
+      "upstream": "pikvm/pikvm",
+      "local_branch": "master",
+      "release_tag": "v2-hdmi-zero2w-arm-20261129",
+      "release_url": "https://github.com/wangma/pikvm/releases/tag/v2-hdmi-zero2w-arm-20261129",
+      "assets": [
+        "v2-hdmi-zero2w-arm-20261129.img.xz",
+        "v2-hdmi-zero2w-arm-20261129.img.xz.sha1"
+      ]
+    },
+    {
+      "name": "wangma/orangepi-build",
+      "upstream": "orangepi-xunlong/orangepi-build",
+      "local_branch": "next",
+      "release_tag": "v1.0.0-reproducible-builds",
+      "release_url": "https://github.com/wangma/orangepi-build/releases/tag/v1.0.0-reproducible-builds",
+      "assets": [
+        "linux-3.4.113-sun8i.tar.gz",
+        "u-boot-2018.05-sun8i-linux3.4.tar.gz"
+      ]
+    }
+  ]
+}
