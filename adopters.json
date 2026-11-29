@@ -23,6 +23,19 @@
         "linux-3.4.113-sun8i.tar.gz",
         "u-boot-2018.05-sun8i-linux3.4.tar.gz"
       ]
+    },
+    {
+      "name": "wangma/orangepi-batch-flash",
+      "upstream": "balena-io/etcher",
+      "local_branch": "main",
+      "release_tag": "orangepi-batch-flash-aarch64-linux-20261129",
+      "release_url": "https://github.com/wangma/orangepi-batch-flash/releases/tag/orangepi-batch-flash-aarch64-linux-20261129",
+      "assets": [
+        "orangepi-batch-flash-aarch64-linux-20261129.tar.gz",
+        "orangepi-batch-flash-aarch64-linux-20261129.tar.gz.sha256",
+        "orangepi-batch-flash-aarch64-linux-20261129.RELEASE-NOTES.md",
+        "SHA256SUMS"
+      ]
     }
   ]
 }

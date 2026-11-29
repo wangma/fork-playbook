@@ -72,6 +72,7 @@ fork → 本地实现 → 建立自己的发布线 → 发布脱离上游的 rel
 | --- | --- | --- | --- | --- |
 | [wangma/pikvm](https://github.com/wangma/pikvm) | `pikvm/pikvm` | `master` | [v2-hdmi-zero2w-arm-20261129](https://github.com/wangma/pikvm/releases/tag/v2-hdmi-zero2w-arm-20261129) | `v2-hdmi-zero2w-arm-20261129.img.xz` + `.sha1` |
 | [wangma/orangepi-build](https://github.com/wangma/orangepi-build) | `orangepi-xunlong/orangepi-build` | `next` | [v1.0.0-reproducible-builds](https://github.com/wangma/orangepi-build/releases/tag/v1.0.0-reproducible-builds) | `linux-3.4.113-sun8i.tar.gz`、`u-boot-2018.05-sun8i-linux3.4.tar.gz` |
+| [wangma/orangepi-batch-flash](https://github.com/wangma/orangepi-batch-flash) | `balena-io/etcher` | `main` | [orangepi-batch-flash-aarch64-linux-20261129](https://github.com/wangma/orangepi-batch-flash/releases/tag/orangepi-batch-flash-aarch64-linux-20261129) | `orangepi-batch-flash-aarch64-linux-20261129.tar.gz` + `.sha256` |
 
 未登记的仓库视为尚未采用本规则。完成迁移后，请更新 `adopters.json` 和上面的表格，或提交 PR。
 
