@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-12",
   "rule_repository": "wangma/fork-playbook",
   "repositories": [
     {
@@ -35,6 +35,17 @@
         "orangepi-batch-flash-aarch64-linux-20261129.tar.gz.sha256",
         "orangepi-batch-flash-aarch64-linux-20261129.RELEASE-NOTES.md",
         "SHA256SUMS"
+      ]
+    },
+    {
+      "name": "wangma/cline",
+      "upstream": "cline/cline",
+      "local_branch": "internal-build",
+      "release_tag": "cline-vscode-4.1.28-20261212",
+      "release_url": "https://github.com/wangma/cline/releases/tag/cline-vscode-4.1.28-20261212",
+      "assets": [
+        "cline-vscode-4.1.28-20261212.vsix",
+        "cline-vscode-4.1.28-20261212.vsix.sha256"
       ]
     }
   ]
