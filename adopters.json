@@ -91,6 +91,17 @@
         "SHA256SUMS",
         "RELEASE-NOTES.md"
       ]
+    },
+    {
+      "name": "wangma/crossdesk",
+      "upstream": "kunkundi/crossdesk",
+      "local_branch": "win-amd64-v1.7.10",
+      "release_tag": "crossdesk-win-amd64-20261212",
+      "release_url": "https://github.com/wangma/crossdesk/releases/tag/crossdesk-win-amd64-20261212",
+      "assets": [
+        "crossdesk-win-amd64-1.7.10.exe",
+        "SHA256SUMS"
+      ]
     }
   ]
 }
