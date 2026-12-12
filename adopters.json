@@ -17,11 +17,17 @@
       "name": "wangma/orangepi-build",
       "upstream": "orangepi-xunlong/orangepi-build",
       "local_branch": "next",
-      "release_tag": "v1.0.0-reproducible-builds",
-      "release_url": "https://github.com/wangma/orangepi-build/releases/tag/v1.0.0-reproducible-builds",
+      "release_tag": "orangepi-build-orangepi4pro-jammy-20261212",
+      "release_url": "https://github.com/wangma/orangepi-build/releases/tag/orangepi-build-orangepi4pro-jammy-20261212",
       "assets": [
-        "linux-3.4.113-sun8i.tar.gz",
-        "u-boot-2018.05-sun8i-linux3.4.tar.gz"
+        "Orangepi4pro_1.1.0_ubuntu_jammy_server_linux6.6.98.img.xz",
+        "Orangepi4pro_1.1.0_ubuntu_jammy_server_linux6.6.98.img.xz.sha256",
+        "orangepi4pro-jammy-6.6.98-debs.tar.gz",
+        "orangepi4pro-jammy-6.6.98-debs.tar.gz.sha256",
+        "RELEASE-NOTES.md"
+      ],
+      "previous_releases": [
+        "v1.0.0-reproducible-builds"
       ]
     },
     {
