@@ -47,6 +47,32 @@
         "cline-vscode-4.1.28-20261212.vsix",
         "cline-vscode-4.1.28-20261212.vsix.sha256"
       ]
+    },
+    {
+      "name": "wangma/crossdesk",
+      "upstream": "kunkundi/crossdesk",
+      "local_branch": "linux-arm64-v1.7.10",
+      "release_tag": "crossdesk-linux-arm64-20261212",
+      "release_url": "https://github.com/wangma/crossdesk/releases/tag/crossdesk-linux-arm64-20261212",
+      "assets": [
+        "crossdesk-linux-arm64-1.7.10.deb",
+        "crossdesk-virtual-desktop-xfce-linux-arm64-1.7.10.deb",
+        "SHA256SUMS",
+        "RELEASE-NOTES.md"
+      ]
+    },
+    {
+      "name": "wangma/crossdesk",
+      "upstream": "kunkundi/crossdesk",
+      "local_branch": "android-v1.7.10",
+      "release_tag": "crossdesk-android-arm64-20261212",
+      "release_url": "https://github.com/wangma/crossdesk/releases/tag/crossdesk-android-arm64-20261212",
+      "assets": [
+        "crossdesk-android-arm64-unsigned-1.7.10.apk",
+        "crossdesk-android-arm64-debug-1.7.10.apk",
+        "SHA256SUMS",
+        "RELEASE-NOTES.md"
+      ]
     }
   ]
 }
