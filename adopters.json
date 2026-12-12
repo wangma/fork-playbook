@@ -55,6 +55,18 @@
       ]
     },
     {
+      "name": "wangma/cline",
+      "upstream": "cline/cline",
+      "local_branch": "internal-build",
+      "release_tag": "cline-cli-windows-x64-20261212",
+      "release_url": "https://github.com/wangma/cline/releases/tag/cline-cli-windows-x64-20261212",
+      "assets": [
+        "cline-cli-windows-x64-3.0.76.exe",
+        "cline-cli-windows-x64-3.0.76.exe.sha256",
+        "RELEASE-NOTES.md"
+      ]
+    },
+    {
       "name": "wangma/crossdesk",
       "upstream": "kunkundi/crossdesk",
       "local_branch": "linux-arm64-v1.7.10",
